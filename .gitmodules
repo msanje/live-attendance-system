@@ -1,0 +1,9 @@
+[submodule "websocket"]
+	path = websocket
+	url = git@github.com:msanje/attendance-system-ws.git
+[submodule "backend"]
+	path = backend
+	url = git@github.com:msanje/attendance-system-backend.git
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:msanje/attendance-system-frontend.git
